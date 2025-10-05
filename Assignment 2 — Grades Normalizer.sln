@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assignment 2 — Grades Normalizer", "Assignment 2 — Grades Normalizer\Assignment 2 — Grades Normalizer.csproj", "{A0FBC5CA-6802-48C2-B631-AD4BA34F331E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A0FBC5CA-6802-48C2-B631-AD4BA34F331E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0FBC5CA-6802-48C2-B631-AD4BA34F331E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0FBC5CA-6802-48C2-B631-AD4BA34F331E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0FBC5CA-6802-48C2-B631-AD4BA34F331E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2F1AE0AA-F00E-4048-955B-1DA8A4F2D894}
+	EndGlobalSection
+EndGlobal
